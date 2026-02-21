@@ -1,0 +1,40 @@
+Dicas para criar um projeto next padronizado:
+
+1. Verificar versão do node -> node -v
+2. Se não possuir, verificar a versão LTS disponível -> nvm ls
+   E instalar a versão LTS -> nvm install lts/nome_da_versao
+   Para salvar uma versão node no repositório -> nvm alias default lts/nome_da_versao
+3. Criar o arquivo .nvmrc para definir a versão padrão, dessa forma ao executar nvm install não precisa detalhar, pega a versão definida no arquivo
+4. Executar o npm init, mudando o license para MIT
+5. Instalar o next -> npm install next
+6. Instalar o react e react-dom -> npm install react e npm install react-dom
+7. Criar o arquivio .gitignore, adicionando .next e node_modules
+8. Criar o script dev dentro do package.json para conseguir subir o serviço
+  "scripts": {
+    "dev": "next dev"
+  },
+
+9. Alterar a propriedade type do package.json para module
+10. Você pode definir a porta 3000 manualmente e alterar a visibilidade para Public, para testar uma página do Codespaces fora da máquina
+11. Instalar a extensão editorConfig
+12. Criar o arquivo .editorconfig na raiz do projeto, com o seguinte conteúdo
+root = true
+
+[*]
+indent_style = space
+indent_size = 2
+
+13. Instalar a extensão prettier - Code formatter como dependência de desenvolvimento -> npm install prettier -D
+14. Criar o arquivo .prettierignore com o seguinte conteúdo
+  .next
+
+15. Adicionar os scripts lint:check e lint:fix no package.json
+  "scripts": {
+    "dev": "next dev",
+    "lint:check": "prettier --check .",
+    "lint:fix": "prettier --write ."
+  },
+
+
+
+.next
