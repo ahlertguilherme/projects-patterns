@@ -35,6 +35,6 @@ indent_size = 2
     "lint:fix": "prettier --write ."
   },
 
+16. Configurar o prettier como formatador padrão, acessando as configurações do VS Code e procurando por 'formatter', propriedade Default Formatter
+17. Habilitar a opção 'format on save' e desabilitar o 'Auto Save' 
 
-
-.next
