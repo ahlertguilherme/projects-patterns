@@ -37,4 +37,14 @@ indent_size = 2
 
 16. Configurar o prettier como formatador padrão, acessando as configurações do VS Code e procurando por 'formatter', propriedade Default Formatter
 17. Habilitar a opção 'format on save' e desabilitar o 'Auto Save' 
+18. Instalar um Test Runner -> npm install jest -D
+19. Adicionar nos scripts do package.json o "test": "jest" e "test:watch": "jest -- watch"
+  "scripts": {
+    "dev": "next dev",
+    "lint:check": "prettier --check .",
+    "lint:fix": "prettier --write .",
+    "test": "jest",
+    "test:watch": "jest -- watch"
+  },
+
 
